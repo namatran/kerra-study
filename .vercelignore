@@ -1,0 +1,8 @@
+# Never upload the reference screenshots of the original site (third-party content)
+docs/screenshots/
+scripts/measure/*.json
+scripts/measure/*.png
+scripts/measure/film/
+
+node_modules
+.next
